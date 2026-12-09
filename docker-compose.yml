@@ -21,7 +21,7 @@ services:
     restart: always
     environment:
       PGADMIN_DEFAULT_EMAIL: admin@admin.com
-      PGADMIN_DEFAULT_PASSWORD: taina123
+      PGADMIN_DEFAULT_PASSWORD: CC
     ports:
       - "8081:80"
     depends_on:
